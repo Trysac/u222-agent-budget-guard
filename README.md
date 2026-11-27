@@ -1,7 +1,6 @@
 # agent-budget-guard
 
-[![PyPI version](https://img.shields.io/pypi/v/agent-budget-guard)](https://pypi.org/project/agent-budget-guard/)
-[![License: MIT](https://img.shields.io/pypi/l/agent-budget-guard)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u222-agent-budget-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u222-agent-budget-guard/actions/workflows/ci.yml)
 
 Framework-neutral budget guard for agent runs: caps on steps, tokens, tool calls per tool and elapsed time with an injected clock, nested sub-budgets and terminal exceeded state
@@ -16,10 +15,12 @@ the parent and a terminal exceeded state; cost in currency stays outside (conver
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install agent-budget-guard
+pip install "git+https://github.com/Trysac/u222-agent-budget-guard"
 # or
-uv add agent-budget-guard
+uv add "git+https://github.com/Trysac/u222-agent-budget-guard"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
